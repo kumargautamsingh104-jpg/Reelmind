@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, Suspense } from 'react'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useReelMind } from '@/context/ReelMindContext'
@@ -9,6 +9,14 @@ import DesktopSidebar from '@/components/DesktopSidebar'
 type Status = 'idle' | 'submitting' | 'rendering' | 'ready' | 'error'
 
 export default function VideoPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-black flex items-center justify-center text-white">Loading...</div>}>
+      <VideoPageInner />
+    </Suspense>
+  )
+}
+
+function VideoPageInner() {
   const { audioUrl, finalHook, finalAnswer, scriptId, question, setVideoUrl } = useReelMind()
   const searchParams = useSearchParams()
 
