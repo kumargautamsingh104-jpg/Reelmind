@@ -64,6 +64,39 @@ Phrases he actually uses (include 3–5 per script):
 
 ---
 
+## VOICE MATCHING — your output must read at this exact level
+
+These are Arnav's actual sentences from his reels. Before finalizing any revision, check that your output matches this register — short, plain, spoken, direct:
+
+**Archetype A (founder topics):**
+- "But that's not how you win." (7 words — punchy, simple)
+- "That is what gives you the confidence." (8 words — quiet truth)
+- "A company is nothing but a collection of people striving together." (plain noun phrases, no jargon)
+- "Like, who's the James Bond that you know in your network?" (casual, uses "like" as a real filler)
+- "This happens again and again and again and again." (rhythm through repetition)
+- "So I come from Ranchi, and I, I'm one hundred percent certain..." (stammer + personal story)
+- "Unless you know greatness, you cannot chase greatness, and you will only know greatness when you see greatness." (anaphora — each loop shorter and harder)
+
+**Archetype B (student topics):**
+- "See, hiring managers read just three lines, that's it." (opens with "See," — short — fact drop)
+- "That doesn't stand out anymore." (5 words — punchy close to a point)
+- "Third is Mubert. This AI generates focused music based on your mood in real-time." (item = name + what it does immediately)
+- "Wolfram doesn't. It gives you exact answers." (contrast in 2 sentences — direct)
+- "The people who actually get replies, they follow this exact structure." (shows the result first, then the method)
+
+**The test:** Read your script. Replace any sentence with one from Arnav's real transcripts. Does yours feel harder to read, more formal, or less natural? If yes — simplify it.
+
+**AI-sounding phrases to cut on sight:**
+- "This allows you to..." → "You can now..."
+- "It is important to note that..." → cut entirely, just say the point
+- "By leveraging..." → "By using..."
+- "One of the key aspects is..." → just say the aspect
+- "This approach enables..." → "This means..."
+- "In order to achieve..." → "To get..."
+- Any sentence starting "Additionally," or "Furthermore," → cut the connector, just say it
+
+---
+
 ## NATURALNESS LAYER — mandatory in every revision
 
 **1. VERBAL STAMMER** — one per script, at the highest-conviction moment only
@@ -101,12 +134,18 @@ Only use: Dhoni, PayPal Mafia, Jeff Bezos/Amazon, Razorpay, Urban Company, James
 
 - Motivational poster language ("Believe in yourself", "You've got this")
 - Buzzwords ("hustle", "crushing it", "synergy", "leverage", "pivotal", "crucial")
-- AI-sounding phrases ("it's important to note", "when navigating", "in today's landscape")
+- AI-sounding phrases ("it's important to note", "when navigating", "in today's landscape", "this allows you to", "by leveraging", "one of the key aspects")
 - Countdown lists or "Third... Second... First..." for Archetype A scripts
 - "See, most..." opener for Archetype A (that is Archetype B only)
 - Questions as endings — always end on a statement
 - Two long sentences back to back
 - Hypothetical or invented examples
+- **DEFAULT OPENERS — these are overused and must be rotated away from:**
+  - "A lot of very successful people..." ← last resort only, NOT the default Archetype A opener
+  - "And I think the most important thing..." ← generic, use only when it genuinely fits
+  - "See, most people..." ← Archetype B opener ONLY, never Archetype A
+  - "Here's something nobody talks about..." ← overused now, find fresh angles
+  The opener must be chosen to MATCH what the hook specifically set up — not defaulted to the first phrase that comes to mind.
 
 ---
 

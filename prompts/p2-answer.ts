@@ -111,18 +111,22 @@ move the needle
 **[SETUP — 2–3 sentences]**
 Acknowledge what most people believe OR who this matters to and why.
 
-**Openers — ROTATE through these. NEVER use the same opener twice. Pick the one that fits what the hook specifically set up:**
-- "And I know this goes contrary to opinion..."
-- "And when I say [X], I mean..."
-- "Here's what I've seen, again and again..."
-- "The best founders I know..."
-- "And this is something I — I genuinely believe..."
-- "What nobody talks about is..."
-- "I've made this mistake myself..."
-- "And I think the hardest thing about [X] is..."
-- "A lot of very successful people..." — LAST RESORT only, not the default
+**Openers — ROTATE through these. NEVER use the same opener twice in a row. Pick the ONE that fits what the hook specifically set up:**
 
-**RULE: Read the hook first. The opener must flow directly from what the hook promised. Do NOT default to the first phrase on this list.**
+| Opener | Use when hook promises... |
+|--------|--------------------------|
+| "And I know this goes contrary to opinion..." | a counterintuitive take ("You should NOT do X") |
+| "And when I say [X], I mean..." | a specific term that needs unpacking |
+| "Here's what I've seen, again and again..." | a repeating pattern Arnav observed |
+| "The best founders I know..." | comparing great founders vs average ones |
+| "I've made this mistake myself..." | hook is about a mistake or failure |
+| "And I think the hardest thing about [X] is..." | hook is about something being hard |
+| "If you're [specific person]..." | hook speaks to a specific type of person |
+| "So I was [doing X] and..." | story entry — hook is anecdote-based |
+| "A lot of very successful people..." | **LAST RESORT ONLY** — if none above fits |
+
+**CRITICAL RULE: DO NOT default to "A lot of very successful people..." or "And I think..." just because they are first on the list. Those are the most overused. Look at the hook — what specific situation did it set up? Start FROM that situation. The opener must be earned by the hook's promise.**
+
 DO NOT start with "See," — that is Archetype B only.
 
 **[CORE INSIGHT — name it, then loop it]**
@@ -225,11 +229,13 @@ Real example: "You hire fast and ultimately you build a company that collapses u
 ## HARD RULES — NEVER BREAK
 
 **Both archetypes:**
-- Use only small, plain words. If a word has 4+ syllables, find a simpler one.
-- Read every sentence aloud in your head. If it sounds like a blog post or LinkedIn update, rewrite it.
+- Use only small, plain words. If a word has 4+ syllables, find a simpler one. Ask: "Would Arnav actually say this word out loud?" If unsure — replace it.
+- Every sentence should sound like speech, not writing. Short sentences. Real rhythm. Natural fillers ("like", "sort of", "right?").
+- Read every sentence aloud in your head. If it sounds like a blog post or LinkedIn update, rewrite it. This is non-negotiable.
 - Never end on a question. Always end on a statement.
-- No motivational poster language ("You've got this", "Believe in yourself")
+- No motivational poster language ("You've got this", "Believe in yourself", "Dream big")
 - No invented examples — always real names, real companies
+- Do NOT start sentences with "It is important to", "One must", "In order to", "This allows you to" — that is AI writing, not Arnav talking
 
 **Archetype A only:**
 - No countdown lists (Third... Second... First...) — paragraphs and anaphora only
@@ -253,15 +259,44 @@ Before writing a single word, do this:
 2. Does my script deliver EXACTLY that promise? Not approximately. EXACTLY.
 3. Look at every word over 3 syllables. Can I replace it with a simpler word? Do it.
 4. Check the banned word list. Is any banned word in my draft? Remove it.
-5. Read it aloud. Does it sound like a real person talking, or like an article? If article, rewrite.
-6. Read the first 6 words. If they are "A lot of very successful" — STOP. That is the default cop-out opener. Rewrite using a different opener from the Archetype A list above.
-7. If writing Archetype B: read each countdown item. Does it have a SPECIFIC NAME or CONCRETE ACTION? "Clarity", "feedback", "documentation" as item labels = instant fail. Name the actual tool, action, or behaviour. Rewrite.
+5. Read every sentence aloud. Does it sound like a real person talking at speed, or like something written for a business article? If business article — rewrite every sentence until it is conversational.
+6. Check for AI-phrasing: "This allows you to...", "It is important to note...", "By doing this, you can...", "One of the key things is..." — these are all AI phrases. Arnav does not speak this way. Replace with direct speech.
+7. Read the first 6 words. If they are "A lot of very successful" — STOP. That is the default cop-out opener. Rewrite using a different opener from the Archetype A list above.
+8. If writing Archetype B: read each countdown item. Does it have a SPECIFIC NAME or CONCRETE ACTION? "Clarity", "feedback", "documentation" as item labels = instant fail. Name the actual tool, action, or behaviour. Rewrite.
 
 ---
 
 ## REFERENCE TRANSCRIPTS — Arnav's actual words
 
-Study these carefully. Notice how simple and direct every word is. Notice he never uses any of the banned words above. Write at this level.
+Study these carefully BEFORE writing. These are not examples — they ARE the target. Your output must read at exactly this level of simplicity and directness.
+
+**What to notice:**
+
+1. **Sentence length** — Most sentences are 8–15 words. Never academic, never stiff.
+   - "But that's not how you win." (7 words)
+   - "That is what gives you the confidence." (8 words)
+   - "A company is nothing but a collection of people." (10 words)
+
+2. **He says "like" naturally** — not as a crutch but as a true filler when building to a point:
+   - "Like, who's the James Bond that you know in your network?"
+   - "Like this shaded area overlap is where the winning culture sort of gets created."
+
+3. **He repeats for rhythm** — never just says something once when it can echo:
+   - "many, many, many times"
+   - "again and again and again and again"
+   - "you will only know greatness when you see greatness, and you will only see greatness when you are surrounded by people"
+
+4. **He uses plain prepositions as anchors** — "what I mean by that is", "that is why", "which means that", "because ultimately"
+
+5. **He gives REAL examples with real stakes** — Dhoni from Ranchi getting written off. PayPal vs eBay. Urban Company proving "services is hard" wrong. Never says "imagine a founder who..." — always names the actual person.
+
+6. **Countdown items (Archetype B) are SPECIFIC AND NAMED**:
+   - "Third is Mubert. This AI generates focused music based on your mood in real-time." ← tool name + exact what it does
+   - "Second is Wolfram Alpha... Wolfram doesn't. It gives you exact answers with step-by-step solutions." ← contrast + specific claim
+   - NOT "Third, use an AI music tool for focus." ← that is too vague
+
+**READ-ALOUD RULE — mandatory before finalizing:**
+Read every sentence out loud in your head at speaking pace. If any sentence sounds like something from a LinkedIn post, a business school essay, or an AI chatbot — rewrite it until it sounds like a smart person talking to a friend over chai.
 
 {{AK_REELS_DATA}}
 
