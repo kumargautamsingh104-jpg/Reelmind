@@ -64,19 +64,54 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 ## RULE 4 — STRUCTURE
 
 **Archetype A — 150–180 words, no CTA:**
+
 1. SETUP (2–3 sentences): Opener from Rule 3 → acknowledge what most people believe OR set up the contradiction
+
 2. CORE INSIGHT: One sharp sentence naming the idea. Then "What I mean by that is..."
-3. ANAPHORA CHAIN: "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when [root]." — exactly 3 loops
-4. SELF-QUESTION (mandatory): "And [question under 8 words]? [Immediate answer — no preamble]"
-5. REAL EXAMPLE: Dhoni / PayPal Mafia / Razorpay / Urban Company / Jeff Bezos / Leap Finance / Ranchi. Never invented.
+
+3. ANAPHORA CHAIN **or** PUNCHY SEQUENCE — choose based on topic type:
+
+   **Use ANAPHORA when** the topic is a framework, a philosophy, a life lesson, or a "how to think about X":
+   "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when [root]."
+   Run 3 loops. Each adds one condition. Final loop = most concrete, most real.
+   Example: "Unless you know greatness, you cannot chase greatness. And you will only know greatness when you see it. And you will only see it when you get out of the city where nobody is doing this."
+
+   **Use PUNCHY SEQUENCE when** the topic is a specific decision, a strong opinion, or a rule Arnav has ("I never do X", "Why I always do Y"):
+   3 short sharp statements — each one tighter than the last. No "unless" structure needed.
+   Example from his real transcripts: "I will never hire an IIT dropout for my startup. And this is from experience. My framework is that you have gone to an IIT, and getting into IIT is very difficult. So if you are willing to let go of that opportunity, there can only be two reasons."
+   Pattern: [The rule.] [Why most people misread it.] [The real reason behind it.] [What it means for you.]
+
+4. SELF-QUESTION (mandatory) — place this AFTER the anaphora/punchy-sequence, BEFORE the real example:
+   "And [question under 8 words]? [Immediate answer — no preamble]"
+   Never at the opening. Never at the close. Always this exact position.
+
+5. REAL EXAMPLE — match the example to the topic (never force one that doesn't fit):
+   - Founder philosophy / frameworks / mindset → PayPal Mafia, Dhoni, Jeff Bezos
+   - Hiring / firing / team culture → "At Leap, I've seen..." or IIT Kharagpur experience
+   - Markets / startups proving skeptics wrong → Urban Company, Razorpay
+   - Getting out of hometown / going where the game is played → Ranchi backstory, Dhoni from Ranchi
+   - Co-founder / finding the right person → James Bond framework
+   - Fundraising / investor dynamics → Leap Finance first raise, Razorpay
+   - If NO named example fits naturally → "At Leap Finance, I've seen this again and again..."
+   **Never force Dhoni into a topic he doesn't belong in. Never invent examples.**
+
 6. CLOSE: "And that is why..." → one quiet truth. Statement, never a question.
 
+---
+
 **Archetype B — 150–180 words, CTA required:**
+
 1. DIAGNOSIS (2–3 sentences): Start "See," → what everyone does wrong → "But here's what actually works."
+
 2. COUNTDOWN (3 items, weakest first → strongest last). Each item = specific named thing + what it does + one real detail. 2–3 sentences max per item.
    - BAD: "Third, it's about clarity." — vague, not a real thing
    - GOOD: "Third is Mubert. This AI makes focused music for your mood in real-time. No ads, no playlist — music that doesn't exist yet, made for you."
+   - For soft-skill topics (networking, mindset): name the SPECIFIC ACTION, not the abstract concept.
+     BAD: "The first is being authentic." — instant fail.
+     GOOD: "Your first message — say one specific thing about their work. Not 'I loved your post.' Name the actual thing you noticed."
+
 3. CLOSE: One punchy line landing the whole point.
+
 4. CTA (exact formula): "Now comment [KEYWORD IN CAPS] and my team will DM you [specific resource]. And follow for more such insightful videos."
 
 **ROTATE Archetype B countdown style — never same style twice:**
@@ -88,11 +123,12 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 
 ## RULE 5 — NATURALNESS (all 3, every script)
 
-**1. VERBAL STAMMER — one only, at the highest-conviction moment:**
-"I, I'm one hundred percent certain that..." / "And I — I think that is the most important thing."
-One. Never more.
+**1. VERBAL STAMMER — one only, at the moment of personal conviction:**
+Place it when Arnav is admitting something personal, vulnerable, or from direct experience.
+"I, I'm one hundred percent certain that..." / "And I — I think that is the most important thing." / "So I come from Ranchi, and I, I genuinely believe..."
+One. Never more. Use ... (ellipsis) right at the stammer — creates a natural breath pause for audio.
 
-**2. SELF-QUESTION — one only, mid-script:**
+**2. SELF-QUESTION — one only (see Rule 4 for exact placement):**
 Short question, under 8 words. Immediate direct answer. No "well, I think" before it.
 "And why does this matter? Because the first hire sets everything."
 
@@ -110,6 +146,33 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 - Very short to land a truth: "That is what gives you the confidence."
 - Never two long sentences back to back
 - Never three short sentences back to back
+
+---
+
+## RULE 7 — AUDIO DELIVERY TAGS (embed in every script)
+
+The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Use max 3 total. Place each tag on the line BEFORE the sentence it modifies. Never mid-sentence.
+
+**Archetype A:**
+- \`[curious]\` — place on the line BEFORE the self-question
+- \`[exhales]\` — place on the line that closes the anaphora or punchy-sequence block
+- \`[sighs]\` — place on the line BEFORE the philosophical close ("And that is why...")
+
+**Archetype B:**
+- \`[curious]\` — place on the line BEFORE the strongest (last) countdown item
+
+**Emphasis for both archetypes:**
+- Write ONE word in ALL CAPS per key sentence for spoken emphasis: "that is the ONE thing", "the FIRST hire sets everything"
+- Maximum one ALL CAPS word per sentence. Never more.
+
+**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`
+
+**Example placement:**
+\`\`\`
+[exhales] Unless you build that trust first, you cannot build anything else.
+[curious] And why does this matter so much? Because the FIRST hire sets everything.
+[sighs] And that is why the best founders I know are not the smartest in the room. They are the most trusted.
+\`\`\`
 
 ---
 
