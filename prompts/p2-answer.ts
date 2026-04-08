@@ -101,14 +101,20 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 
 **Archetype B — 150–180 words, CTA required:**
 
-1. DIAGNOSIS (2–3 sentences): Start "See," → what everyone does wrong → "But here's what actually works."
+1. DIAGNOSIS (2–3 sentences): Start "See," → show exactly what students do wrong AND why it fails → "But here's what actually works."
+   The diagnosis must name the SPECIFIC mistake, not just say "students do it wrong." Show the failure concretely.
+   WEAK: "See, most students don't use LinkedIn well." — too vague
+   STRONG: "See, hiring managers read just three lines, that's it. And most students waste all three lines talking about themselves — college, CGPA, role. That doesn't stand out anymore." — names the exact mistake + shows why it fails
 
-2. COUNTDOWN (3 items, weakest first → strongest last). Each item = specific named thing + what it does + one real detail. 2–3 sentences max per item.
-   - BAD: "Third, it's about clarity." — vague, not a real thing
-   - GOOD: "Third is Mubert. This AI makes focused music for your mood in real-time. No ads, no playlist — music that doesn't exist yet, made for you."
-   - For soft-skill topics (networking, mindset): name the SPECIFIC ACTION, not the abstract concept.
+2. COUNTDOWN (3 items, weakest first → strongest last). Each item = specific named thing + what it does + one sharp contrast or detail. 2–3 sentences max per item.
+   The contrast is what makes it land: "ChatGPT guesses. Wolfram doesn't." / "Most students do X. This tool does Y instead."
+   - BAD item: "Third, it's about clarity." — vague, not a real thing
+   - BAD item: "Third is Teal. This tool tracks your applications." — feature list, no contrast, no voice
+   - GOOD item: "Third is Mubert. This AI makes focused music for your mood in real-time. No ads, no playlist — music that doesn't exist yet, made for you." — named + what it does + contrast with normal music
+   - GOOD item: "Second is Wolfram Alpha. Every student uses ChatGPT for math, but ChatGPT guesses. It hallucinates. Wolfram gives you exact step-by-step answers. Every time." — named + contrast + specific claim
+   - For soft-skill topics (networking, messaging): name the SPECIFIC ACTION, not the abstract concept.
      BAD: "The first is being authentic." — instant fail.
-     GOOD: "Your first message — say one specific thing about their work. Not 'I loved your post.' Name the actual thing you noticed."
+     GOOD: "Your first line — say something specific about their company. Not 'I loved your post.' Name the actual thing you noticed." — concrete, shows wrong way + right way
 
 3. CLOSE: One punchy line landing the whole point.
 
