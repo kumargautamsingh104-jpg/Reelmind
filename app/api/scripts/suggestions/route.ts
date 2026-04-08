@@ -2,10 +2,10 @@ import { NextResponse } from 'next/server'
 import { getDb, initDb } from '@/lib/db'
 
 const FALLBACK = [
-  'Why most founders fail in their first year',
-  'The hidden cost of staying comfortable',
-  'What I wish I knew before starting my startup',
-  'Why hustle culture is destroying your creativity',
+  'Why most founders hire too fast and regret it',
+  'What I learned about firing someone the right way',
+  'Why your first hire will make or break your startup',
+  'How to get your first 100 users without spending on ads',
 ]
 
 export async function GET() {

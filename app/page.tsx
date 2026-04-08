@@ -7,49 +7,6 @@ import DesktopSidebar from '@/components/DesktopSidebar'
 import Logo from '@/components/Logo'
 import { useReelMind } from '@/context/ReelMindContext'
 
-// 4 pillars — all from Arnav's founder POV (Unicorn Leap, Indian youth audience)
-// 5 topics per pillar → each refresh picks 1 per pillar → very low repeat chance
-const SUGGESTION_PILLARS = [
-  // Pillar 1 — Building Unicorn Leap / Founder reality
-  [
-    'What nobody tells you about building a startup in India',
-    'The moment I almost shut down Unicorn Leap and what changed',
-    'How I got our first 100 users with zero ad spend',
-    'The biggest hiring mistake I made at Unicorn Leap',
-    'Why I left a safe career to build something from scratch',
-  ],
-  // Pillar 2 — Founder lessons on people, team, hiring
-  [
-    'Why your first hire will make or break your startup',
-    'The one trait I look for before hiring anyone at Unicorn Leap',
-    'Why most early-stage founders hire too fast and regret it',
-    'What I learned about firing people nobody talks about',
-    'Why culture is not what you say — it is what you tolerate',
-  ],
-  // Pillar 3 — Money, growth, early traction
-  [
-    'How Indian startups can get their first 1000 users without funding',
-    'Why chasing funding before product-market fit is a trap',
-    'What I wish I knew about unit economics before starting Unicorn Leap',
-    'The one metric that actually matters in your first year',
-    'Why most Indian founders focus on the wrong thing in year one',
-  ],
-  // Pillar 4 — Mindset / Hard truths for ambitious young Indians
-  [
-    "What separates founders from employees: it's not what you think",
-    'Why playing it safe is the riskiest thing you can do in your 20s',
-    'The real reason smart people end up in average careers',
-    'Why your college rank means nothing after your first job',
-    'What I tell every 22-year-old who wants to build something',
-  ],
-]
-
-// Always 1 per pillar → guaranteed 4 balanced chips, very low repeat chance
-function getBalancedSuggestions() {
-  return SUGGESTION_PILLARS.map(
-    pillar => pillar[Math.floor(Math.random() * pillar.length)]
-  )
-}
 
 const TONE_OPTIONS = [
   { id: 'raw', label: 'Raw & Real', desc: 'Unfiltered personal truth' },
@@ -70,9 +27,16 @@ export default function HomePage() {
   const [suggestions, setSuggestions] = useState<string[]>([])
 
   useEffect(() => {
-    // Run on every mount AND every time user comes back to this page
-    setSuggestions(getBalancedSuggestions())
-    const onFocus = () => setSuggestions(getBalancedSuggestions())
+    // Fetch suggestions from DB — shows actual topics Arnav has created reels about
+    const fetchSuggestions = () => {
+      fetch('/api/scripts/suggestions')
+        .then(r => r.json())
+        .then(d => { if (d.suggestions?.length) setSuggestions(d.suggestions) })
+        .catch(() => {})
+    }
+    fetchSuggestions()
+    // Refresh when user comes back to tab
+    const onFocus = () => fetchSuggestions()
     window.addEventListener('focus', onFocus)
     return () => window.removeEventListener('focus', onFocus)
   }, [])
