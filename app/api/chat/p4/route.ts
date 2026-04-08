@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { getOpenAI, MODEL, withRetry } from '@/lib/openai'
+import { getOpenAI, withRetry } from '@/lib/openai'
 import { P4_PROMPT } from '@/prompts/p4-final'
+
+// Script refinement uses the full model — voice quality matters here
+const SCRIPT_MODEL = 'gpt-4o'
 
 export async function POST(req: NextRequest) {
   try {
@@ -21,7 +24,7 @@ export async function POST(req: NextRequest) {
 
     // withRetry handles 529 overloaded + 429 rate limit with exponential backoff
     const stream = await withRetry(() => client.chat.completions.create({
-      model: MODEL,
+      model: SCRIPT_MODEL,
       stream: true,
       messages: [
         { role: 'system', content: systemPrompt },

@@ -1,8 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { getOpenAI, MODEL, cleanDashes, withRetry } from '@/lib/openai'
+import { getOpenAI, cleanDashes, withRetry } from '@/lib/openai'
 import { P2_PROMPT } from '@/prompts/p2-answer'
 import { AK_REELS_FOUNDER } from '@/data/ak-reels-founder'
 import { AK_REELS_STUDENT } from '@/data/ak-reels-student'
+
+// Script generation uses the full model — voice quality matters here
+const SCRIPT_MODEL = 'gpt-4o'
 
 export async function POST(req: NextRequest) {
   try {
@@ -37,7 +40,7 @@ export async function POST(req: NextRequest) {
       .replace('{{AK_REELS_DATA}}', transcripts.join('\n\n---\n\n'))
 
     const completion = await withRetry(() => client.chat.completions.create({
-      model: MODEL,
+      model: SCRIPT_MODEL,
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: `${userArchetypePrefix}Hook: ${hook ?? question}\n\nQuestion/Topic: ${question}` },
