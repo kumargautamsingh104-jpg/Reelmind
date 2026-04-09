@@ -136,15 +136,16 @@ export default function HomePage() {
                 />
                 <div style={{ marginTop: 10 }}>
                   <p style={{ fontSize: 11, color: '#cbd5e1', marginBottom: 7 }}>Quick fill</p>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
                     {suggestions.map(s => (
                       <button key={s} onClick={() => setQuestion(s)}
                         style={{
-                          fontSize: 11, padding: '4px 10px', borderRadius: 0, cursor: 'pointer',
+                          fontSize: 11, padding: '6px 10px', borderRadius: 0, cursor: 'pointer',
                           background: question === s ? 'rgba(99,102,241,0.1)' : '#f1f5f9',
                           border: '1px solid ' + (question === s ? 'rgba(99,102,241,0.3)' : '#e2e8f0'),
                           color: question === s ? '#6366f1' : '#64748b',
-                          transition: 'all 0.12s', whiteSpace: 'nowrap', fontFamily: 'inherit',
+                          transition: 'all 0.12s', fontFamily: 'inherit',
+                          textAlign: 'left', whiteSpace: 'normal', lineHeight: 1.4,
                         }}
                       >{s}</button>
                     ))}
@@ -160,11 +161,12 @@ export default function HomePage() {
                   <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#6366f1' }}>② Tone</span>
                   <span style={{ fontSize: 10, color: '#94a3b8' }}>optional</span>
                 </div>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, alignItems: 'stretch' }}>
                   {TONE_OPTIONS.map(t => (
                     <button key={t.id} onClick={() => setSelectedTone(selectedTone === t.id ? '' : t.id)}
                       style={{
                         padding: '10px 12px', borderRadius: 0, textAlign: 'left', cursor: 'pointer',
+                        minHeight: 56, display: 'flex', flexDirection: 'column', justifyContent: 'center',
                         background: selectedTone === t.id ? 'rgba(99,102,241,0.08)' : '#f8faff',
                         border: '1.5px solid ' + (selectedTone === t.id ? 'rgba(99,102,241,0.35)' : '#e2e8f0'),
                         transition: 'all 0.12s', fontFamily: 'inherit',
