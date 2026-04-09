@@ -353,7 +353,7 @@ export default function TentativePage() {
 
         {/* Sticky footer — action buttons */}
         {showScript && (
-          <div className="flex gap-3 shrink-0 px-5 py-4"
+          <div className="flex gap-3 shrink-0 px-5 pt-3 pb-6"
             style={{ borderTop: '1px solid #e2e8f0', background: '#ffffff' }}>
             {/* Regen */}
             <button

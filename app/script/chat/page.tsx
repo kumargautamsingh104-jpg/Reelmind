@@ -72,7 +72,8 @@ export default function ChatPage() {
         <div className="flex-1 overflow-hidden">
           <ChatInterface messages={displayMessages} input={input} onInputChange={setInput} onSend={handleSend}
             loading={loading} streamingContent={streamingContent} onFinalize={handleFinalize}
-            placeholder="Make it sharper... Cut the second point..." finalizeLabel="↑ Apply to script" />
+            placeholder="Make it sharper... Cut the second point..." finalizeLabel="↑ Apply to script"
+            welcomeMessage={WELCOME_MSG.content} />
         </div>
       </div>
     </div>

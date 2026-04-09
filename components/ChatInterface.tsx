@@ -8,7 +8,7 @@ interface Props {
   onInputChange: (v: string) => void; onSend: () => void
   loading: boolean; streamingContent?: string
   onFinalize?: (content: string) => void; placeholder?: string
-  finalizeLabel?: string
+  finalizeLabel?: string; welcomeMessage?: string
 }
 
 function wordCount(t: string) { return t.trim().split(/\s+/).filter(Boolean).length }
@@ -17,19 +17,44 @@ const bubbleBase: React.CSSProperties = {
   wordBreak: 'break-word', overflowWrap: 'break-word', whiteSpace: 'pre-wrap', minWidth: 0,
 }
 
-export default function ChatInterface({ messages, input, onInputChange, onSend, loading, streamingContent = '', onFinalize, placeholder = 'Type a message...', finalizeLabel = '✓ Finalize' }: Props) {
+export default function ChatInterface({ messages, input, onInputChange, onSend, loading, streamingContent = '', onFinalize, placeholder = 'Type a message...', finalizeLabel = '✓ Finalize', welcomeMessage }: Props) {
   const bottomRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLTextAreaElement>(null)
+  const editTextareaRef = useRef<HTMLTextAreaElement>(null)
   const [editingIdx, setEditingIdx] = useState<number | null>(null)
   const [editDraft, setEditDraft] = useState('')
 
   useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: 'smooth' }) }, [messages, streamingContent])
 
+  // Auto-expand textarea to full height when edit mode opens
+  useEffect(() => {
+    if (editingIdx !== null && editTextareaRef.current) {
+      const el = editTextareaRef.current
+      el.style.height = 'auto'
+      el.style.height = el.scrollHeight + 'px'
+    }
+  }, [editingIdx])
+
+  // Detect welcome-only state — single assistant message matching the welcome text
+  const isWelcomeOnly = welcomeMessage
+    ? messages.length === 1 && messages[0].role === 'assistant' && messages[0].content === welcomeMessage
+    : false
+
   return (
     <div className="flex flex-col h-full" style={{ minWidth: 0, background: '#f0f4ff' }}>
       {/* Messages */}
       <div className="flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-3" style={{ minWidth: 0 }}>
-        {messages.map((msg, i) => {
+        {/* Welcome empty state — centered hint instead of a full bubble */}
+        {isWelcomeOnly ? (
+          <div className="flex-1 flex flex-col items-center justify-center px-6 gap-3 text-center" style={{ paddingTop: 48 }}>
+            <div style={{ fontSize: 13, color: '#94a3b8', lineHeight: 1.7, maxWidth: 280 }}>
+              {messages[0].content}
+            </div>
+            <div style={{ fontSize: 10, color: '#c7d2fe', fontWeight: 600, letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              type below to refine
+            </div>
+          </div>
+        ) : messages.map((msg, i) => {
           const isAI = msg.role === 'assistant'
           const canFinalize = isAI && onFinalize && wordCount(msg.content) >= 50
           const isEditing = editingIdx === i
@@ -44,6 +69,7 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
                     ✎ Editing
                   </div>
                   <textarea
+                    ref={editTextareaRef}
                     autoFocus
                     value={editDraft}
                     onChange={e => {
@@ -51,7 +77,7 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
                       e.currentTarget.style.height = 'auto'
                       e.currentTarget.style.height = e.currentTarget.scrollHeight + 'px'
                     }}
-                    rows={6}
+                    rows={1}
                     className="w-full text-[13.5px] leading-relaxed resize-none outline-none"
                     style={{
                       background: '#ffffff',
@@ -78,6 +104,21 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
                     >
                       Cancel
                     </button>
+                    {onFinalize && (
+                      <button
+                        onClick={() => { onFinalize(editDraft); setEditingIdx(null); setEditDraft('') }}
+                        className="transition-all active:scale-95"
+                        style={{
+                          fontSize: 11, fontWeight: 700, padding: '5px 18px',
+                          borderRadius: 0, border: 'none',
+                          background: 'linear-gradient(135deg, #6366f1, #818cf8)',
+                          color: '#ffffff', cursor: 'pointer',
+                          boxShadow: '0 2px 8px rgba(99,102,241,0.3)',
+                        }}
+                      >
+                        ↑ Apply to script
+                      </button>
+                    )}
                   </div>
                 </div>
               ) : (
