@@ -3,9 +3,8 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { useReelMind, Message } from '@/context/ReelMindContext'
+import { useReelMind } from '@/context/ReelMindContext'
 import DesktopSidebar from '@/components/DesktopSidebar'
-import ChatInterface from '@/components/ChatInterface'
 
 type Status = 'idle' | 'generating' | 'ready' | 'regenerating' | 'error'
 
@@ -14,7 +13,6 @@ export default function AudioPage() {
   const {
     finalHook, finalAnswer, question, scriptId, audioUrl,
     setAudioUrl, setFinalScript,
-    audioMessages, addAudioMessage,
   } = useReelMind()
 
   const [status, setStatus] = useState<Status>('idle')
@@ -35,9 +33,6 @@ export default function AudioPage() {
   const [error, setError] = useState('')
   const [saving, setSaving] = useState(false)
   const [finalized, setFinalized] = useState(false)
-  const [chatInput, setChatInput] = useState('')
-  const [chatLoading, setChatLoading] = useState(false)
-  const [streamingContent, setStreamingContent] = useState('')
 
   const wordCount = [localHook, localAnswer].join(' ').trim().split(/\s+/).filter(Boolean).length
 
@@ -69,55 +64,6 @@ export default function AudioPage() {
       setError(e instanceof Error ? e.message : 'Failed to generate audio')
       setStatus('error')
     }
-  }
-
-  // ── Chat send ──────────────────────────────────────────────────
-  const handleChatSend = async () => {
-    if (!chatInput.trim() || chatLoading) return
-    const userMsg: Message = { role: 'user', content: chatInput.trim() }
-    addAudioMessage(userMsg)
-    setChatInput('')
-    setChatLoading(true)
-    setStreamingContent('')
-    try {
-      const res = await fetch('/api/chat/audio', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          hook: localHook,
-          answer: localAnswer,
-          messages: [...audioMessages, userMsg],
-        }),
-      })
-      if (!res.ok || !res.body) throw new Error('Chat failed')
-      const reader = res.body.getReader()
-      const decoder = new TextDecoder()
-      let full = ''
-      while (true) {
-        const { done, value } = await reader.read()
-        if (done) break
-        full += decoder.decode(value, { stream: true })
-        setStreamingContent(full)
-      }
-      setStreamingContent('')
-      addAudioMessage({ role: 'assistant', content: full })
-    } catch {
-      setStreamingContent('')
-      addAudioMessage({ role: 'assistant', content: 'Something went wrong. Try again.' })
-    } finally {
-      setChatLoading(false)
-    }
-  }
-
-  // ── Apply AI suggestion + regenerate ──────────────────────────
-  const handleApplyAndRegenerate = (content: string) => {
-    // First line = hook, rest = answer
-    const lines = content.split('\n').map(l => l.trim()).filter(Boolean)
-    const newHook = lines[0] || localHook
-    const newAnswer = lines.slice(1).join('\n').trim() || localAnswer
-    setLocalHook(newHook)
-    setLocalAnswer(newAnswer)
-    generateAudio(`${newHook}\n\n${newAnswer}`)
   }
 
   // ── Shared: upload audio + update Zustand + save DB ─────────
@@ -282,7 +228,7 @@ export default function AudioPage() {
             </div>
           )}
 
-          {/* READY — audio player + chat */}
+          {/* READY — audio player + regenerate */}
           {(status === 'ready' || status === 'regenerating') && localAudioUrl && (
             <div className="h-full flex flex-col overflow-hidden">
 
@@ -317,47 +263,40 @@ export default function AudioPage() {
                   <audio controls src={localAudioUrl} style={{ width: '100%', outline: 'none' }} preload="auto" />
                 </div>
 
-                {/* Download Voice button — only when fully ready, not while regenerating */}
+                {/* Download + Regenerate buttons — only when fully ready */}
                 {status === 'ready' && (
-                  <a
-                    href={localAudioUrl ?? '#'}
-                    download="voiceover.mp3"
-                    className="flex items-center justify-center gap-2 font-bold text-[12px] transition-all active:scale-95"
-                    style={{
-                      padding: '9px 0', color: '#ffffff',
-                      background: 'linear-gradient(135deg, #6366f1, #818cf8)',
-                      textDecoration: 'none', letterSpacing: '0.02em',
-                      boxShadow: '0 2px 8px rgba(99,102,241,0.25)',
-                    }}>
-                    ⬇ Download Voice
-                  </a>
+                  <div className="flex gap-2">
+                    <a
+                      href={localAudioUrl ?? '#'}
+                      download="voiceover.mp3"
+                      className="flex-1 flex items-center justify-center gap-2 font-bold text-[12px] transition-all active:scale-95"
+                      style={{
+                        padding: '9px 0', color: '#ffffff',
+                        background: 'linear-gradient(135deg, #6366f1, #818cf8)',
+                        textDecoration: 'none', letterSpacing: '0.02em',
+                        boxShadow: '0 2px 8px rgba(99,102,241,0.25)',
+                      }}>
+                      ⬇ Download Voice
+                    </a>
+                    <button
+                      onClick={() => generateAudio()}
+                      className="flex-1 flex items-center justify-center gap-2 font-bold text-[12px] transition-all active:scale-95"
+                      style={{
+                        padding: '9px 0', color: '#6366f1',
+                        background: '#ffffff',
+                        border: '1.5px solid #c7d2fe',
+                        letterSpacing: '0.02em',
+                        cursor: 'pointer',
+                        boxShadow: '0 2px 8px rgba(99,102,241,0.10)',
+                      }}>
+                      ↺ Regenerate Voice
+                    </button>
+                  </div>
                 )}
               </div>
 
-              {/* Chat section — refine with AI */}
-              <div className="flex-1 overflow-hidden flex flex-col" style={{ minHeight: 0 }}>
-                <div className="shrink-0 flex items-center gap-3 px-5 py-2"
-                  style={{ borderBottom: '1px solid #f1f5f9', background: '#f8faff' }}>
-                  <div className="flex-1 h-px" style={{ background: '#e2e8f0' }} />
-                  <span className="text-[10px] font-semibold uppercase tracking-widest" style={{ color: '#a78bfa' }}>
-                    Refine with AI
-                  </span>
-                  <div className="flex-1 h-px" style={{ background: '#e2e8f0' }} />
-                </div>
-                <div className="flex-1 overflow-hidden" style={{ minHeight: 0 }}>
-                  <ChatInterface
-                    messages={audioMessages}
-                    input={chatInput}
-                    onInputChange={setChatInput}
-                    onSend={handleChatSend}
-                    loading={chatLoading}
-                    streamingContent={streamingContent}
-                    onFinalize={handleApplyAndRegenerate}
-                    finalizeLabel="↑ Apply & Regenerate"
-                    placeholder="Make it punchier... add a pause... more conversational..."
-                  />
-                </div>
-              </div>
+              {/* Empty space filler */}
+              <div className="flex-1" />
             </div>
           )}
 
