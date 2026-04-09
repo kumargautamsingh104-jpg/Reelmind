@@ -232,12 +232,12 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
             rows={1}
             className="flex-1 text-[13.5px] resize-none outline-none disabled:opacity-50"
             style={{
-              background: '#ffffff', border: '1.5px solid #bfdbfe', borderRadius: 0,
+              background: '#eff6ff', border: '1.5px solid #93c5fd', borderRadius: 0,
               padding: '10px 14px', maxHeight: 100, color: '#0f172a', minWidth: 0,
               transition: 'border-color 0.15s, box-shadow 0.15s',
             }}
             onFocus={e => { e.currentTarget.style.borderColor = '#6366f1'; e.currentTarget.style.boxShadow = '0 0 0 3px rgba(99,102,241,0.12)' }}
-            onBlur={e => { e.currentTarget.style.borderColor = '#bfdbfe'; e.currentTarget.style.boxShadow = 'none' }}
+            onBlur={e => { e.currentTarget.style.borderColor = '#93c5fd'; e.currentTarget.style.boxShadow = 'none' }}
           />
           <button onClick={onSend} disabled={loading || !input.trim()}
             className="w-10 h-10 flex items-center justify-center font-bold shrink-0 transition-all active:scale-95 disabled:opacity-25"
