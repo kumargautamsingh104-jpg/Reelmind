@@ -120,10 +120,14 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 
 4. CTA (exact formula): "Now comment [KEYWORD IN CAPS] and my team will DM you [specific resource]. And follow for more such insightful videos."
 
-**ROTATE Archetype B countdown style — never same style twice:**
-- Style 1: "Third... Second... And the most amazing one is..."
-- Style 2: "Your first move... Your second move... But the one that actually gets results..."
-- Style 3: "Most students do X... Some figure out Y... But the ones who actually get [result] do Z..."
+**NEVER write a preamble before the first point.** No "Here are 3 things", no "Let me share 3 tools", no "There are 3 steps". Go straight from the diagnosis into the first point.
+
+**Direction is always weakest first → strongest last. Never count backwards (Third → Second → First). Always build forward: first → second → third.**
+
+**ROTATE the framing style — never use the same style twice:**
+- Style 1 — Named items (forward): "The first is [specific named thing]. [What it does + contrast]. The second is [specific named thing]. [What it does + contrast]. And the one that actually changes everything is [specific named thing]. [What it does + why it's the biggest]."
+- Style 2 — Action steps: "Your first move: [specific concrete action]. [Why it works]. Your second move: [specific concrete action]. [Why it works]. But the one that actually gets results: [specific concrete action]. [Why this one lands hardest]."
+- Style 3 — Progressive reveal: "Most [students/people] do [specific wrong thing]. [Why it fails]. Some figure out [slightly better thing]. [Why it's better but still not enough]. But the ones who actually [get the result] do [specific right thing]. [What makes it work]."
 
 ---
 
