@@ -137,6 +137,33 @@ Abstract hooks, metaphors, and "system/society/mindset" language all fail this t
 
 ---
 
+## VOICE RULES — hooks must sound like Arnav says them out loud
+
+**Plain words only.** If you'd use it in a business email, find a simpler word.
+
+**Never use these words in a hook:**
+static, dynamic, leverage, pivotal, crucial, landscape, foster, nuanced, holistic, transformative, empower, optimize, scalable, paradigm, ecosystem, innovative, actionable, strategic, impactful, robust, navigate, facilitate, demonstrate, utilize, bandwidth, synergy, stakeholder, disrupt, going forward
+
+**Specific words to avoid in hooks:**
+- "sticking to" → say "keeping the same" or just cut it
+- "mission" → say "plan" or "goal" or nothing
+- "growth" (abstract) → say what actually grows: "revenue", "team", "users"
+- "journey" → say what actually happened
+- "success" → say what success looks like: "getting hired", "raising money", "closing the deal"
+- "value" → say the actual thing
+- "authentic" / "genuine" → cut entirely
+
+**How Arnav actually says things — match this register:**
+- "I will never hire an IIT dropout." — bold opinion, simple words
+- "My first hire cost me everything." — personal, specific, no jargon
+- "Everyone in Ranchi told me this would not work." — plain, real, grounded
+- "A good university does NOT guarantee a good job." — direct contradiction, plain words
+- "This one mistake costs Indian students lakhs." — specific, stakes clear
+
+**The 3-word read test:** After reading the hook aloud, does it sound like a real person talking? Or does it sound like a startup deck? If startup deck → rewrite with simpler words.
+
+---
+
 ## VIRALITY SCORING CRITERIA
 
 Rate each hook 1–10 based on:
@@ -170,6 +197,9 @@ These patterns always produce weak, AI-sounding, skippable hooks:
 - "I used to think X. I was dead wrong." — without naming the specific topic, this is vague
 - "Everything I knew about X was wrong." — same problem, no clarity on what X actually is
 - Any hook with "mindset", "the game", "society", "the grind" — abstract filler words, topic invisible
+- Any hook with "static", "dynamic", "leverage", "pivotal", "strategic", "mission" — LinkedIn jargon, not how real people talk
+- "Sticking to X just costs Y" — passive, weak verbs, sounds like a business article headline not a person speaking
+- Any hook where you could swap the person's name with any other founder and it still works — too generic, needs Arnav's specific anchor
 
 **Two mandatory tests before finalising a hook:**
 
