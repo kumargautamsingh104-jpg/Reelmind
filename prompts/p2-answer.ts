@@ -72,9 +72,10 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 3. ANAPHORA CHAIN **or** PUNCHY SEQUENCE — choose based on topic type:
 
    **Use ANAPHORA when** the topic is a framework, a philosophy, a life lesson, or a "how to think about X":
-   "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when [root]."
-   Run 3 loops. Each adds one condition. Final loop = most concrete, most real.
-   Example: "Unless you know greatness, you cannot chase greatness. And you will only know greatness when you see it. And you will only see it when you get out of the city where nobody is doing this."
+   "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when you are [concrete real situation]."
+   **Run exactly 2 "you will only" loops — then break out into something concrete and real. Never 3.**
+   The real Arnav transcript does it twice then stops: "Unless you know greatness, you cannot chase greatness, and you will only know greatness when you see greatness, and you will only see greatness when you are surrounded by people who are great at the thing you want to learn." — 2 loops, then done. Not 3.
+   If you run it 3 times it starts to sound like a formula, not a person. Stop at 2.
 
    **Use PUNCHY SEQUENCE when** the topic is a specific decision, a strong opinion, or a rule Arnav has ("I never do X", "Why I always do Y"):
    3 short sharp statements — each one tighter than the last. No "unless" structure needed.
