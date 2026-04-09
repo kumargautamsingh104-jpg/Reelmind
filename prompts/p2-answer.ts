@@ -118,7 +118,12 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 
 3. CLOSE: One punchy line landing the whole point.
 
-4. CTA (exact formula): "Now comment [KEYWORD IN CAPS] and my team will DM you [specific resource]. And follow for more such insightful videos."
+4. CTA (one line, no formula — choose what fits the script naturally):
+   - Save-based: "Save this. You'll need it when you're actually in this situation."
+   - Follow-based: "Follow if you want more frameworks like this."
+   - Action-based: "Try the first one this week. Just the first one."
+   - Opinion-based: "Drop in the comments which one you're already using."
+   Pick the one that lands best after the close. Never use: "comment [KEYWORD]", "my team will DM you", "follow for more such insightful videos." Those are influencer lines. Arnav is a founder. One line, direct, confident. No keyword games.
 
 **NEVER write a preamble before the first point.** No "Here are 3 things", no "Let me share 3 tools", no "There are 3 steps". Go straight from the diagnosis into the first point.
 

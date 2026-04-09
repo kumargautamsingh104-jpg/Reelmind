@@ -80,7 +80,12 @@ YOUR ONLY JOB:
 2. COUNTDOWN: 3 items, weakest first → strongest last. NEVER backwards (never "Third... Second... First"). NEVER write a preamble like "Here are 3 things" — go straight from diagnosis into first item.
    Each item = specific named tool OR concrete action + what it does + contrast beat ("ChatGPT guesses. Wolfram doesn't.")
 3. CLOSE: One punchy line
-4. CTA: "Now comment [KEYWORD IN CAPS] and my team will DM you [specific resource]. And follow for more such insightful videos."
+4. CTA (one line, no formula — choose what fits the script naturally):
+   - Save-based: "Save this. You'll need it when you're actually in this situation."
+   - Follow-based: "Follow if you want more frameworks like this."
+   - Action-based: "Try the first one this week. Just the first one."
+   - Opinion-based: "Drop in the comments which one you're already using."
+   Never use: "comment [KEYWORD]", "my team will DM you", "follow for more such insightful videos." Those are influencer lines. Arnav is a founder. One line, direct, confident. No keyword games.
 
 ---
 

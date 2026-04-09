@@ -32,8 +32,8 @@ export async function POST(req: NextRequest) {
       archetypeLock = '⚠️ ARCHETYPE LOCKED: You MUST use ARCHETYPE A — FOUNDER WISDOM REEL for this script. Do NOT use Archetype B. Do NOT write "See," opener. Do NOT write any countdown list. Do NOT include a CTA. Use ANAPHORA for philosophy/framework topics, or PUNCHY SEQUENCE for specific decisions/opinions — choose based on the topic as instructed in the prompt.\n\n'
       userArchetypePrefix = 'ARCHETYPE A LOCKED — Founder Wisdom Reel. No countdown. No CTA. Use anaphora or punchy sequence based on topic type.\n\n'
     } else if (audience === 'student') {
-      archetypeLock = '⚠️ ARCHETYPE LOCKED: You MUST use ARCHETYPE B — STUDENT GROWTH HACK REEL for this script. Do NOT use Archetype A. Include 3 countdown items (weakest first → strongest last, NEVER backwards) and the exact CTA formula. NEVER write "Here are 3 things" before starting.\n\n'
-      userArchetypePrefix = 'ARCHETYPE B LOCKED — Student Growth Hack Reel. Countdown (forward: weakest first → strongest last) + CTA required.\n\n'
+      archetypeLock = '⚠️ ARCHETYPE LOCKED: You MUST use ARCHETYPE B — STUDENT GROWTH HACK REEL for this script. Do NOT use Archetype A. Include 3 countdown items (weakest first → strongest last, NEVER backwards). End with ONE short founder CTA line — NEVER "comment [KEYWORD]", NEVER "my team will DM you", NEVER "follow for more such insightful videos". NEVER write "Here are 3 things" before starting.\n\n'
+      userArchetypePrefix = 'ARCHETYPE B LOCKED — Student Growth Hack Reel. Countdown (forward: weakest first → strongest last) + one founder CTA line required.\n\n'
     }
 
     const systemPrompt = archetypeLock + P2_PROMPT
