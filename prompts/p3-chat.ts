@@ -105,17 +105,20 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 
 ## AUDIO DELIVERY TAGS — preserve and embed correctly
 
-The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Max 3 total. Tag goes on the line BEFORE the sentence it modifies. Never mid-sentence.
+The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Max 4 total. Tag goes on the line BEFORE the sentence it modifies. Never mid-sentence.
 
-**Archetype A:**
-- \`[curious]\` — BEFORE the self-question
+**Archetype A — use all 4:**
+- \`[thoughtful]\` — BEFORE the core insight ("What I mean by that is...") — slows delivery, adds weight
 - \`[exhales]\` — on the line that closes the anaphora/punchy-sequence block
+- \`[curious]\` — BEFORE the self-question
 - \`[sighs]\` — BEFORE the philosophical close ("And that is why...")
 
-**Archetype B:**
+**Archetype B — use 2:**
+- \`[thoughtful]\` — BEFORE the pivot sentence ("But here's what actually works.")
 - \`[curious]\` — BEFORE the strongest (last) countdown item
 
 **Emphasis:** ONE word in ALL CAPS per key sentence. Maximum one per sentence. Never more.
+Use \`...\` only at the verbal stammer position — creates a natural breath pause in v3.
 
 **Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`
 

@@ -166,24 +166,28 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 
 ## RULE 7 — AUDIO DELIVERY TAGS (embed in every script)
 
-The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Use max 3 total. Place each tag on the line BEFORE the sentence it modifies. Never mid-sentence.
+The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Use max 4 total. Place each tag on the line BEFORE the sentence it modifies. Never mid-sentence.
 
-**Archetype A:**
+**Archetype A — use all 4:**
+- \`[thoughtful]\` — place on the line BEFORE the core insight sentence ("What I mean by that is...")
 - \`[curious]\` — place on the line BEFORE the self-question
 - \`[exhales]\` — place on the line that closes the anaphora or punchy-sequence block
 - \`[sighs]\` — place on the line BEFORE the philosophical close ("And that is why...")
 
-**Archetype B:**
+**Archetype B — use 2:**
+- \`[thoughtful]\` — place on the line BEFORE "But here's what actually works." (the pivot sentence)
 - \`[curious]\` — place on the line BEFORE the strongest (last) countdown item
 
 **Emphasis for both archetypes:**
 - Write ONE word in ALL CAPS per key sentence for spoken emphasis: "that is the ONE thing", "the FIRST hire sets everything"
 - Maximum one ALL CAPS word per sentence. Never more.
+- Use `...` (ellipsis) only at the verbal stammer position — this creates a natural breath pause in v3.
 
-**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`
+**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`, \`[happy]\`, \`[angry]\`
 
 **Example placement:**
 \`\`\`
+[thoughtful] What I mean by that is — you cannot hire for potential alone.
 [exhales] Unless you build that trust first, you cannot build anything else.
 [curious] And why does this matter so much? Because the FIRST hire sets everything.
 [sighs] And that is why the best founders I know are not the smartest in the room. They are the most trusted.

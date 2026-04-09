@@ -31,15 +31,16 @@ export async function POST(req: NextRequest) {
       body: JSON.stringify({
         text,
         model_id: 'eleven_v3',
-        // stability: 0.3 → "Creative" range per ElevenLabs v3 docs — more expressive,
-        //   better response to [sighs] [exhales] [laughs] audio tags in the script
-        // similarity_boost: 0.80 → small variance allowed for natural delivery
-        // style: 0.45 → reduced so audio tags do the emotional work, not forced style
+        // stability: 0.25 → lower = more expressive, better audio tag response ([sighs],
+        //   [exhales], [thoughtful], [curious]) — v3 docs say creative range is 0.2-0.4
+        // similarity_boost: 0.75 → slightly looser so v3 can breathe and vary naturally
+        // style: 0.35 → low so audio tags + ALL CAPS emphasis do the work, not forced style
+        // use_speaker_boost: true → enhances speaker characteristics for clarity
         // output_format: mp3_44100_128 → 44.1kHz / 128kbps (high quality, default is 22kHz)
         voice_settings: {
-          stability: 0.3,
-          similarity_boost: 0.80,
-          style: 0.45,
+          stability: 0.25,
+          similarity_boost: 0.75,
+          style: 0.35,
           use_speaker_boost: true,
         },
       }),

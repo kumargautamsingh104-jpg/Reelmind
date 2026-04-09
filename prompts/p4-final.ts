@@ -188,13 +188,20 @@ The final script will be synthesised by ElevenLabs Eleven v3. This model reads s
 
 Embed v3 audio tags at the correct emotional moments. Rules:
 
-**Allowed tags (max 4 total per script, use even fewer if natural):**
-- \`[sighs]\` — place BEFORE the philosophical kicker or the quiet conviction close (Archetype A only)
-- \`[exhales]\` — place AFTER the anaphora chain climax, on the line that lands the conclusion
-- \`[laughs]\` — ONE per script maximum, only at a genuine counterintuitive or ironic reveal — never forced
-- \`[curious]\` — place BEFORE the mid-script self-question moment only
+**Allowed tags — Archetype A (use all 4):**
+- \`[thoughtful]\` — place BEFORE the core insight sentence ("What I mean by that is...") — slows delivery, adds weight
+- \`[exhales]\` — place BEFORE the line that closes the anaphora or punchy-sequence block
+- \`[curious]\` — place BEFORE the mid-script self-question
+- \`[sighs]\` — place BEFORE the philosophical close ("And that is why...")
 
-**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`, accent tags, any sound effects
+**Allowed tags — Archetype B (use 2):**
+- \`[thoughtful]\` — place BEFORE the pivot sentence ("But here's what actually works.")
+- \`[curious]\` — place BEFORE the strongest (last) countdown item
+
+**Optional for both:**
+- \`[laughs]\` — ONE maximum, only at a genuine counterintuitive or ironic reveal — never forced
+
+**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`, \`[happy]\`, \`[angry]\`, accent tags, any sound effects
 
 **Punctuation for delivery (v3 responds to these — SSML break tags are NOT supported):**
 - Use \`...\` (ellipsis) at the verbal stammer position — creates a natural breath pause
@@ -203,13 +210,18 @@ Embed v3 audio tags at the correct emotional moments. Rules:
 
 **Tag placement rule:** Tags go on the line BEFORE the sentence they modify. Never mid-sentence.
 
-**Example — Archetype A close:**
+**Example — Archetype A:**
 \`\`\`
+[thoughtful] What I mean by that is — you cannot hire for potential alone.
 [exhales] Unless you build that trust, you cannot build anything else.
-And that is why... [sighs] the best founders I know are not the smartest people in the room. They are the most trusted.
+[curious] And why does this matter so much? Because the FIRST hire sets everything.
+[sighs] And that is why the best founders I know are not the smartest people in the room. They are the most trusted.
 \`\`\`
 
-**Example — self-question:**
+**Example — Archetype B:**
 \`\`\`
-[curious] And why does this matter so much? Because the FIRST hire sets everything.
+[thoughtful] But here's what actually works.
+The first is Notion AI...
+The second is Perplexity...
+[curious] And the one that actually changes everything is Granola.
 \`\`\``

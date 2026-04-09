@@ -42,9 +42,9 @@ export async function POST(req: NextRequest) {
         text: scriptText,
         model_id: 'eleven_v3',
         voice_settings: {
-          stability: 0.35,
-          similarity_boost: 0.85,
-          style: 0.5,
+          stability: 0.28,
+          similarity_boost: 0.78,
+          style: 0.35,
           use_speaker_boost: true,
         },
       }),
