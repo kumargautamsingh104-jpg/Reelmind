@@ -184,44 +184,64 @@ Nothing else. No preamble like "Here is the revised script:". Just the output bl
 
 ## AUDIO DELIVERY LAYER — mandatory in every revision
 
-The final script will be synthesised by ElevenLabs Eleven v3. This model reads square-bracket tags as real delivery instructions — the listener NEVER hears the tag text, only the emotion it triggers.
-
-Embed v3 audio tags at the correct emotional moments. Rules:
-
-**Allowed tags — Archetype A (use all 4):**
-- \`[thoughtful]\` — place BEFORE the core insight sentence ("What I mean by that is...") — slows delivery, adds weight
-- \`[exhales]\` — place BEFORE the line that closes the anaphora or punchy-sequence block
-- \`[curious]\` — place BEFORE the mid-script self-question
-- \`[sighs]\` — place BEFORE the philosophical close ("And that is why...")
-
-**Allowed tags — Archetype B (use 2):**
-- \`[thoughtful]\` — place BEFORE the pivot sentence ("But here's what actually works.")
-- \`[curious]\` — place BEFORE the strongest (last) countdown item
-
-**Optional for both:**
-- \`[laughs]\` — ONE maximum, only at a genuine counterintuitive or ironic reveal — never forced
-
-**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`, \`[happy]\`, \`[angry]\`, accent tags, any sound effects
-
-**Punctuation for delivery (v3 responds to these — SSML break tags are NOT supported):**
-- Use \`...\` (ellipsis) at the verbal stammer position — creates a natural breath pause
-- Use ALL CAPS on ONE word per key sentence for emphasis (e.g., "that is the ONE thing")
-- Never more than one ALL CAPS word per sentence
+ElevenLabs Eleven v3 reads [square bracket] tags as first-class delivery tokens — they reshape how the entire sentence is spoken. The listener NEVER hears the tag text, only the emotion it triggers. V3 treats emotion as part of the speech model, not post-processing.
 
 **Tag placement rule:** Tags go on the line BEFORE the sentence they modify. Never mid-sentence.
+
+---
+
+**Archetype A — 5 tags, placed precisely:**
+
+1. \`[hesitates]\` — on the same line as the verbal stammer sentence
+   "And I — [hesitates] I think that is the most important thing."
+   More organic than just writing "I, I'm" — v3's native hesitation varies timing naturally.
+
+2. \`[thoughtful]\` — BEFORE "What I mean by that is..." — slows delivery, adds weight.
+
+3. \`[exhales]\` — BEFORE the line that closes the anaphora or punchy-sequence block.
+
+4. \`[curious]\` — BEFORE the self-question.
+
+5. \`[reflective]\` — BEFORE "And that is why..." — use INSTEAD of [sighs].
+   [reflective] = someone who lived through it. [sighs] = performance.
+
+**Optional Archetype A (only if genuinely earned):**
+- \`[resigned tone]\` — BEFORE failure admission ("I've made this mistake myself...")
+- \`[wistful]\` — BEFORE Ranchi/hometown backstory
+- \`[awe]\` — BEFORE sentences about Dhoni, PayPal Mafia, or a great founder
+
+---
+
+**Archetype B — 3 tags:**
+
+1. \`[thoughtful]\` — BEFORE "But here's what actually works."
+2. \`[pauses]\` — AFTER the pivot, BEFORE the first countdown item (lets the diagnosis land)
+3. \`[curious]\` — BEFORE the strongest (last) countdown item
+
+---
+
+**Punctuation for delivery (v3 responds — SSML break tags NOT supported):**
+- Use \`...\` at the hesitation/stammer moment — pairs with \`[hesitates]\` for maximum effect
+- Use ALL CAPS on ONE word per key sentence for emphasis ("the FIRST hire", "the ONE thing")
+- Never more than one ALL CAPS word per sentence
+
+**Forbidden tags:** \`[excited]\`, \`[shouting]\`, \`[crying]\`, \`[giggles]\`, \`[happy]\`, \`[angry]\`, \`[whispering]\`, accent tags
+These break character — Arnav speaks with quiet conviction, never performance.
+
+---
 
 **Example — Archetype A:**
 \`\`\`
 [thoughtful] What I mean by that is — you cannot hire for potential alone.
 [exhales] Unless you build that trust, you cannot build anything else.
 [curious] And why does this matter so much? Because the FIRST hire sets everything.
-[sighs] And that is why the best founders I know are not the smartest people in the room. They are the most trusted.
+[reflective] And that is why the best founders I know are not the smartest people in the room. They are the most trusted.
 \`\`\`
 
 **Example — Archetype B:**
 \`\`\`
 [thoughtful] But here's what actually works.
-The first is Notion AI...
+[pauses] The first is Notion AI...
 The second is Perplexity...
 [curious] And the one that actually changes everything is Granola.
 \`\`\``

@@ -41,6 +41,8 @@ export async function POST(req: NextRequest) {
       body: JSON.stringify({
         text: scriptText,
         model_id: 'eleven_v3',
+        language_code: 'en',
+        apply_text_normalization: 'on',
         voice_settings: {
           stability: 0.28,
           similarity_boost: 0.78,

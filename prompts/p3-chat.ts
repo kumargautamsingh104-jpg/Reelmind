@@ -105,22 +105,29 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 
 ## AUDIO DELIVERY TAGS — preserve and embed correctly
 
-The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Max 4 total. Tag goes on the line BEFORE the sentence it modifies. Never mid-sentence.
+ElevenLabs Eleven v3 reads [square bracket] tags as first-class delivery tokens — they reshape how the entire sentence is spoken. The listener never hears the tag, only the emotion it triggers. Tag goes on the line BEFORE the sentence it modifies. Never mid-sentence.
 
-**Archetype A — use all 4:**
-- \`[thoughtful]\` — BEFORE the core insight ("What I mean by that is...") — slows delivery, adds weight
-- \`[exhales]\` — on the line that closes the anaphora/punchy-sequence block
-- \`[curious]\` — BEFORE the self-question
-- \`[sighs]\` — BEFORE the philosophical close ("And that is why...")
+**Archetype A — 5 tags:**
+1. \`[hesitates]\` — on the same line as the verbal stammer sentence. More organic than just writing "I, I'm".
+2. \`[thoughtful]\` — BEFORE "What I mean by that is..." — slows delivery, adds weight.
+3. \`[exhales]\` — BEFORE the line that closes the anaphora/punchy-sequence block.
+4. \`[curious]\` — BEFORE the self-question.
+5. \`[reflective]\` — BEFORE "And that is why..." (use INSTEAD of [sighs] — sounds lived-in, not performed).
 
-**Archetype B — use 2:**
-- \`[thoughtful]\` — BEFORE the pivot sentence ("But here's what actually works.")
-- \`[curious]\` — BEFORE the strongest (last) countdown item
+**Optional Archetype A (only if genuinely earned):**
+- \`[resigned tone]\` — BEFORE failure admission sentences
+- \`[wistful]\` — BEFORE Ranchi/hometown backstory
+- \`[awe]\` — BEFORE sentences referencing Dhoni, PayPal Mafia, great founders
+
+**Archetype B — 3 tags:**
+1. \`[thoughtful]\` — BEFORE "But here's what actually works."
+2. \`[pauses]\` — AFTER the pivot, BEFORE the first countdown item.
+3. \`[curious]\` — BEFORE the strongest (last) countdown item.
 
 **Emphasis:** ONE word in ALL CAPS per key sentence. Maximum one per sentence. Never more.
-Use \`...\` only at the verbal stammer position — creates a natural breath pause in v3.
+Use \`...\` at the hesitation/stammer moment — pairs with \`[hesitates]\` for maximum effect.
 
-**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`
+**Forbidden:** \`[excited]\`, \`[shouting]\`, \`[crying]\`, \`[giggles]\`, \`[happy]\`, \`[angry]\`, \`[whispering]\`, accent tags.
 
 ---
 

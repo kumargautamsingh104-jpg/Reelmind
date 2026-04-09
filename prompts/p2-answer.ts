@@ -166,31 +166,73 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 
 ## RULE 7 — AUDIO DELIVERY TAGS (embed in every script)
 
-The script will be read aloud by ElevenLabs Eleven v3. Tags in [square brackets] are delivery instructions — the listener never hears them, only feels them. Use max 4 total. Place each tag on the line BEFORE the sentence it modifies. Never mid-sentence.
+ElevenLabs Eleven v3 reads [square bracket] tags as first-class delivery tokens — they reshape how the entire sentence is spoken, not just add an effect. The listener never hears the tag word, only the emotion it triggers.
 
-**Archetype A — use all 4:**
-- \`[thoughtful]\` — place on the line BEFORE the core insight sentence ("What I mean by that is...")
-- \`[curious]\` — place on the line BEFORE the self-question
-- \`[exhales]\` — place on the line that closes the anaphora or punchy-sequence block
-- \`[sighs]\` — place on the line BEFORE the philosophical close ("And that is why...")
+**V3 treats emotion as part of the speech model — not post-processing. Lower stability (0.25) = tags respond with full expressiveness.**
 
-**Archetype B — use 2:**
-- \`[thoughtful]\` — place on the line BEFORE "But here's what actually works." (the pivot sentence)
-- \`[curious]\` — place on the line BEFORE the strongest (last) countdown item
+---
+
+**Archetype A — use 5 tags, placed precisely:**
+
+1. \`[hesitates]\` — place on the same line as the verbal stammer sentence
+   "And I — [hesitates] I think that is the most important thing."
+   Use INSTEAD of just writing "I, I'm" — v3's native hesitation sounds more organic.
+
+2. \`[thoughtful]\` — place on the line BEFORE "What I mean by that is..."
+   Slows delivery, adds weight before the core unpacking.
+
+3. \`[exhales]\` — place on the line that CLOSES the anaphora or punchy-sequence block
+   The breath after conviction — before the listener has processed it.
+
+4. \`[curious]\` — place on the line BEFORE the self-question
+   "And why does this matter? Because the FIRST hire sets everything."
+
+5. \`[reflective]\` — place on the line BEFORE "And that is why..."
+   Use INSTEAD of [sighs]. [reflective] = someone who lived through it. [sighs] = performance.
+
+**Optional Archetype A (use only if genuinely earned, not forced):**
+- \`[resigned tone]\` — BEFORE "I've made this mistake myself..." (failure admission)
+- \`[wistful]\` — BEFORE Ranchi/hometown backstory sentences
+- \`[awe]\` — BEFORE sentences about Dhoni, PayPal Mafia, or a great founder
+
+---
+
+**Archetype B — use 3 tags:**
+
+1. \`[thoughtful]\` — BEFORE "But here's what actually works." (the pivot)
+2. \`[pauses]\` — AFTER the pivot sentence, BEFORE the first countdown item (lets the diagnosis land)
+3. \`[curious]\` — BEFORE the strongest (last) countdown item
+
+---
 
 **Emphasis for both archetypes:**
-- Write ONE word in ALL CAPS per key sentence for spoken emphasis: "that is the ONE thing", "the FIRST hire sets everything"
+- Write ONE word in ALL CAPS per key sentence for spoken emphasis: "the FIRST hire", "the ONE thing"
 - Maximum one ALL CAPS word per sentence. Never more.
-- Use `...` (ellipsis) only at the verbal stammer position — this creates a natural breath pause in v3.
+- Use \`...\` (ellipsis) at the hesitation/stammer moment — pairs with \`[hesitates]\` for maximum effect.
 
-**Forbidden tags:** \`[excited]\`, \`[whispering]\`, \`[crying]\`, \`[giggles]\`, \`[shouting]\`, \`[happy]\`, \`[angry]\`
+**Forbidden tags:** \`[excited]\`, \`[shouting]\`, \`[crying]\`, \`[giggles]\`, \`[happy]\`, \`[angry]\`, \`[whispering]\`
+These break character — Arnav never shouts or gets giddy. He speaks with quiet conviction.
 
-**Example placement:**
+---
+
+**Full Archetype A example:**
 \`\`\`
-[thoughtful] What I mean by that is — you cannot hire for potential alone.
-[exhales] Unless you build that trust first, you cannot build anything else.
-[curious] And why does this matter so much? Because the FIRST hire sets everything.
-[sighs] And that is why the best founders I know are not the smartest in the room. They are the most trusted.
+Here's what I've seen, again and again.
+[thoughtful] What I mean by that is — you cannot build a company without trust.
+Unless you build trust first, you cannot build anything. And you will only build trust when you hire slowly. And you will only hire slowly when you... [hesitates] when you actually know what you're looking for.
+[exhales] And that is not something you learn in a classroom.
+[curious] And why does this matter? Because the FIRST hire sets everything.
+At Leap, I've seen this again and again — the first five people define the culture for the next five hundred.
+[reflective] And that is why the best founders I know are not the smartest in the room. They are the most trusted.
+\`\`\`
+
+**Archetype B example:**
+\`\`\`
+See, most students send the same LinkedIn message to fifty people. Same template. No response.
+[thoughtful] But here's what actually works.
+[pauses] Your first move — personalise the first line completely. Name one specific thing about their work.
+Your second move — keep the ask tiny. Not "can we meet", but "is this relevant to you?"
+[curious] And the one that actually changes everything — follow up once, exactly five days later, with new context.
 \`\`\`
 
 ---

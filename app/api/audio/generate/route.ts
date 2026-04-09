@@ -31,12 +31,16 @@ export async function POST(req: NextRequest) {
       body: JSON.stringify({
         text,
         model_id: 'eleven_v3',
-        // stability: 0.25 → lower = more expressive, better audio tag response ([sighs],
-        //   [exhales], [thoughtful], [curious]) — v3 docs say creative range is 0.2-0.4
-        // similarity_boost: 0.75 → slightly looser so v3 can breathe and vary naturally
-        // style: 0.35 → low so audio tags + ALL CAPS emphasis do the work, not forced style
+        // language_code: 'en' → enforces English prosody rules for v3 (Indian-accented English)
+        // apply_text_normalization: 'on' → numbers, abbreviations, dates spoken correctly
+        // stability: 0.25 → creative range (v3 docs: 0.2-0.4) — more expressive, better
+        //   response to emotion tags ([reflective], [stammers], [hesitates], [curious] etc.)
+        // similarity_boost: 0.75 → looser so v3 can vary naturally between sentences
+        // style: 0.35 → low so emotion tags + ALL CAPS do the work, not forced style exaggeration
         // use_speaker_boost: true → enhances speaker characteristics for clarity
         // output_format: mp3_44100_128 → 44.1kHz / 128kbps (high quality, default is 22kHz)
+        language_code: 'en',
+        apply_text_normalization: 'on',
         voice_settings: {
           stability: 0.25,
           similarity_boost: 0.75,
