@@ -353,13 +353,13 @@ export default function TentativePage() {
 
         {/* Sticky footer — action buttons */}
         {showScript && (
-          <div className="flex gap-3 shrink-0 px-5 pt-3 pb-6"
+          <div className="flex gap-3 shrink-0 px-5 pt-2 pb-6"
             style={{ borderTop: '1px solid #e2e8f0', background: '#ffffff' }}>
             {/* Regen */}
             <button
               onClick={handleRegenerate}
               disabled={loading}
-              className="flex-1 py-4 text-[13px] flex items-center justify-center gap-1.5 transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
+              className="flex-1 py-2.5 text-[13px] flex items-center justify-center gap-1.5 transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
               style={{
                 background: loading ? '#f8faff' : 'linear-gradient(135deg, #f59e0b, #f97316)',
                 border: 'none',
@@ -377,7 +377,7 @@ export default function TentativePage() {
             <button
               onClick={() => router.push('/script/chat')}
               disabled={loading}
-              className="py-4 text-[13px] font-bold flex items-center justify-center gap-1.5 transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
+              className="py-2.5 text-[13px] font-bold flex items-center justify-center gap-1.5 transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
               style={{
                 flex: 2,
                 background: 'linear-gradient(135deg, #6366f1, #818cf8)',
@@ -392,7 +392,7 @@ export default function TentativePage() {
             <button
               onClick={handleApprove}
               disabled={loading}
-              className="flex-1 py-4 text-[13px] font-bold flex items-center justify-center transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
+              className="flex-1 py-2.5 text-[13px] font-bold flex items-center justify-center transition-all disabled:opacity-40 active:scale-95 whitespace-nowrap"
               style={{
                 background: 'linear-gradient(135deg, #3b82f6, #6366f1)',
                 color: 'white',
