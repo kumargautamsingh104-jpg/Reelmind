@@ -126,7 +126,7 @@ Abstract hooks, metaphors, and "system/society/mindset" language all fail this t
 
 ## LANGUAGE RULES (Non-Negotiable)
 
-- **Max 13 words.** Under 10 is better.
+- **Sweet spot: 8–15 words.** Short is better. Never go over 20 words — hooks that run long lose the viewer before the reel starts.
 - No "In this video..." — instant skip
 - No "Today we're going to talk about..." — same
 - Capitalise for punch: "NOT", "STOP", "NEVER", "THIS"
