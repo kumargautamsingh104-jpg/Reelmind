@@ -220,7 +220,7 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
       </div>
 
       {/* Input bar */}
-      <div className="shrink-0 px-4 py-3" style={{ borderTop: '1px solid #e2e8f0', background: '#ffffff' }}>
+      <div className="shrink-0 px-4 py-3" style={{ borderTop: '1px solid #e2e8f0', background: '#eef0ff' }}>
         <div className="flex items-end gap-2">
           <textarea
             ref={inputRef}
@@ -232,12 +232,12 @@ export default function ChatInterface({ messages, input, onInputChange, onSend, 
             rows={1}
             className="flex-1 text-[13.5px] resize-none outline-none disabled:opacity-50"
             style={{
-              background: '#f8faff', border: '1.5px solid #e2e8f0', borderRadius: 0,
+              background: '#ffffff', border: '1.5px solid #c7d2fe', borderRadius: 0,
               padding: '10px 14px', maxHeight: 100, color: '#0f172a', minWidth: 0,
-              transition: 'border-color 0.15s',
+              transition: 'border-color 0.15s, box-shadow 0.15s',
             }}
-            onFocus={e => { e.currentTarget.style.borderColor = '#6366f1' }}
-            onBlur={e => { e.currentTarget.style.borderColor = '#e2e8f0' }}
+            onFocus={e => { e.currentTarget.style.borderColor = '#6366f1'; e.currentTarget.style.boxShadow = '0 0 0 3px rgba(99,102,241,0.12)' }}
+            onBlur={e => { e.currentTarget.style.borderColor = '#c7d2fe'; e.currentTarget.style.boxShadow = 'none' }}
           />
           <button onClick={onSend} disabled={loading || !input.trim()}
             className="w-10 h-10 flex items-center justify-center font-bold shrink-0 transition-all active:scale-95 disabled:opacity-25"
