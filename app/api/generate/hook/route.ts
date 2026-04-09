@@ -14,6 +14,7 @@ export async function POST(req: NextRequest) {
 
     const completion = await withRetry(() => client.chat.completions.create({
       model: MODEL,
+      temperature: 0.9,
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: `Question: ${question}` },

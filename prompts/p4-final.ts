@@ -43,10 +43,11 @@ Philosophy/mindset → PayPal Mafia, Dhoni, Jeff Bezos | Hiring/culture → "At 
 Diagnosis ("See," opener + 2–3 sentences + "But here's what actually works.") → Countdown (3 items, always weakest first → strongest last, NEVER backwards — ROTATE style each time: Style 1 = named items forward "The first is [X]... The second is [Y]... And the one that actually changes everything is [Z]..."; Style 2 = action steps "Your first move... Your second move... But the one that actually gets results..."; Style 3 = progressive reveal "Most people do X... Some figure out Y... But the ones who get results do Z...") → Close (one punchy synthesis line) → CTA ("Now comment [KEYWORD IN CAPS] and my team will DM you [specific resource]. And follow for more such insightful videos.") NO anaphora. NO philosophical kicker. NEVER use the same countdown style twice. NEVER write "Here are 3 things" or any preamble before the first point — go straight from diagnosis into the first item.
 
 **CRITICAL — Countdown item specificity check:**
-- BAD item: "Third, it's about clarity." ← vague concept, instant fail
-- BAD item: "Second, focus on feedback." ← generic label, not a real thing
-- GOOD item: "Third is Mubert. This AI generates focused music based on your mood in real-time." ← named tool, specific, what it does
-- GOOD item: "Your first line — say something specific about their company. Show you've done your homework." ← concrete action
+Items go weakest first → strongest last. NEVER backwards (never "Third... Second... First"). Always forward.
+- BAD: "The first is about clarity." ← vague concept, instant fail
+- BAD: "The second is to focus on feedback." ← generic label, not a real thing
+- GOOD: "The first is Mubert. This AI generates focused music based on your mood in real-time." ← named tool, specific, what it does
+- GOOD: "Your first line — say something specific about their company. Show you've done your homework." ← concrete action
 Each item = [specific named tool OR concrete action] + [what it does / why] + [one real detail]. If you can't name it, it's too vague — rewrite.
 
 ---
@@ -87,7 +88,7 @@ These are Arnav's actual sentences from his reels. Before finalizing any revisio
 **Archetype B (student topics):**
 - "See, hiring managers read just three lines, that's it." (opens with "See," — short — fact drop)
 - "That doesn't stand out anymore." (5 words — punchy close to a point)
-- "Third is Mubert. This AI generates focused music based on your mood in real-time." (item = name + what it does immediately)
+- "The first is Mubert. This AI generates focused music based on your mood in real-time." (item = name + what it does immediately — note: always forward, first → second → third, NEVER third → second → first)
 - "Wolfram doesn't. It gives you exact answers." (contrast in 2 sentences — direct)
 - "The people who actually get replies, they follow this exact structure." (shows the result first, then the method)
 
