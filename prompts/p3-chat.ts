@@ -107,22 +107,31 @@ Short question, under 8 words. Immediate direct answer. No "well, I think" befor
 
 ElevenLabs Eleven v3 reads [square bracket] tags as first-class delivery tokens — they reshape how the entire sentence is spoken. The listener never hears the tag, only the emotion it triggers. Tag goes on the line BEFORE the sentence it modifies. Never mid-sentence.
 
-**Archetype A — 5 tags:**
-1. \`[hesitates]\` — on the same line as the verbal stammer sentence. More organic than just writing "I, I'm".
-2. \`[thoughtful]\` — BEFORE "What I mean by that is..." — slows delivery, adds weight.
-3. \`[exhales]\` — BEFORE the line that closes the anaphora/punchy-sequence block.
-4. \`[curious]\` — BEFORE the self-question.
-5. \`[reflective]\` — BEFORE "And that is why..." (use INSTEAD of [sighs] — sounds lived-in, not performed).
+**TAG PRESERVATION during refinement:**
+When you rewrite a line that has a delivery tag, carry that tag to the rewritten line at the equivalent emotional beat.
+Only drop a tag if you're removing that entire beat from the script entirely.
+Never strip tags to "clean up" the script — they are the audio delivery instructions, not formatting.
 
-**Optional Archetype A (only if genuinely earned):**
-- \`[resigned tone]\` — BEFORE failure admission sentences
+**Tags follow moments — not the other way around.**
+Place a tag ONLY when the sentence is genuinely heavy, uncertain, or reflective.
+Leave everything else flat. 1–2 tags in 150 words sounds human. 5 tags sounds like AI performing.
+
+**Archetype A — available tags (only when earned):**
+- \`[hesitates]\` — ONLY on a verbal stammer line (uncomfortable, uncertain, personally hard).
+- \`[thoughtful]\` — ONLY before a genuine pivot: "What I mean by that is..."
+- \`[exhales]\` — ONLY after a heavy anaphora/punchy-sequence close.
+- \`[curious]\` — ONLY before a real self-directed question.
+- \`[reflective]\` — ONLY before a lived final truth: "And that is why..." (not on a generic closer).
+
+**Optional Archetype A (only if the topic genuinely contains it):**
+- \`[resigned tone]\` — BEFORE a real failure admission
 - \`[wistful]\` — BEFORE Ranchi/hometown backstory
-- \`[awe]\` — BEFORE sentences referencing Dhoni, PayPal Mafia, great founders
+- \`[awe]\` — BEFORE Dhoni, PayPal Mafia, genuinely awe-inspiring founder example
 
-**Archetype B — 3 tags:**
-1. \`[thoughtful]\` — BEFORE "But here's what actually works."
-2. \`[pauses]\` — AFTER the pivot, BEFORE the first countdown item.
-3. \`[curious]\` — BEFORE the strongest (last) countdown item.
+**Archetype B — available tags (same principle — only when earned):**
+- \`[thoughtful]\` — ONLY if the pivot carries real weight.
+- \`[pauses]\` — ONLY after a heavy pivot, before the first item.
+- \`[curious]\` — ONLY if the final countdown item is genuinely surprising.
 
 **Emphasis:** ONE word in ALL CAPS per key sentence. Maximum one per sentence. Never more.
 Use \`...\` at the hesitation/stammer moment — pairs with \`[hesitates]\` for maximum effect.

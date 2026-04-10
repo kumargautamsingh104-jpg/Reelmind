@@ -173,36 +173,52 @@ ElevenLabs Eleven v3 reads [square bracket] tags as first-class delivery tokens 
 
 ---
 
-**Archetype A — use 5 tags, placed precisely:**
+**Tags follow moments — moments do not follow tags.**
 
-1. \`[hesitates]\` — place on the same line as the verbal stammer sentence
-   "And I — [hesitates] I think that is the most important thing."
-   Use INSTEAD of just writing "I, I'm" — v3's native hesitation sounds more organic.
+Write the script first. Then read it back. Find the sentences that are genuinely heavy, uncertain, or reflective. Only place a tag there. Leave everything else flat.
 
-2. \`[thoughtful]\` — place on the line BEFORE "What I mean by that is..."
-   Slows delivery, adds weight before the core unpacking.
-
-3. \`[exhales]\` — place on the line that CLOSES the anaphora or punchy-sequence block
-   The breath after conviction — before the listener has processed it.
-
-4. \`[curious]\` — place on the line BEFORE the self-question
-   "And why does this matter? Because the FIRST hire sets everything."
-
-5. \`[reflective]\` — place on the line BEFORE "And that is why..."
-   Use INSTEAD of [sighs]. [reflective] = someone who lived through it. [sighs] = performance.
-
-**Optional Archetype A (use only if genuinely earned, not forced):**
-- \`[resigned tone]\` — BEFORE "I've made this mistake myself..." (failure admission)
-- \`[wistful]\` — BEFORE Ranchi/hometown backstory sentences
-- \`[awe]\` — BEFORE sentences about Dhoni, PayPal Mafia, or a great founder
+A 150-word script with 1–2 tags placed at the right moment sounds like a person.
+A 150-word script with 5 tags sounds like AI performing emotion. Avoid this.
 
 ---
 
-**Archetype B — use 3 tags:**
+**Archetype A — available tags (use only when the sentence genuinely earns it):**
 
-1. \`[thoughtful]\` — BEFORE "But here's what actually works." (the pivot)
-2. \`[pauses]\` — AFTER the pivot sentence, BEFORE the first countdown item (lets the diagnosis land)
-3. \`[curious]\` — BEFORE the strongest (last) countdown item
+\`[hesitates]\` — ONLY when Arnav is saying something uncomfortable, uncertain, or personally hard.
+   Place on the SAME LINE as the verbal stammer.
+   "And I — [hesitates] I think that is the most important thing."
+   Skip entirely if the script has no genuine doubt or admission moment. Flat delivery is also human.
+
+\`[thoughtful]\` — ONLY at a genuine pivot from observation → insight.
+   Place on the line BEFORE "What I mean by that is..."
+   Skip if the pivot flows naturally without weight.
+
+\`[exhales]\` — ONLY after a genuinely heavy anaphora or punchy-sequence block.
+   Place on the line BEFORE the closing conviction line.
+   Skip if the conviction block is light or factual.
+
+\`[curious]\` — ONLY when the script has a real self-directed question.
+   Place on the line BEFORE that question.
+   Skip if there's no self-question — never invent one just to use this tag.
+
+\`[reflective]\` — ONLY when the final line is a lived, hard-won truth.
+   Place on the line BEFORE "And that is why..."
+   Skip if the closer is more factual or action-oriented.
+
+**Optional (only if the topic genuinely contains this):**
+- \`[resigned tone]\` — BEFORE a real failure admission ("I've made this mistake myself...")
+- \`[wistful]\` — BEFORE Ranchi/hometown backstory
+- \`[awe]\` — BEFORE Dhoni, PayPal Mafia, or a genuinely awe-inspiring founder example
+
+**Rule of thumb:** If you can remove the tag and the sentence still reads the same — remove the tag. Tags are punctuation for emotion, not decoration.
+
+---
+
+**Archetype B — available tags (same principle — only when earned):**
+
+\`[thoughtful]\` — ONLY if the pivot to "But here's what actually works." carries real weight.
+\`[pauses]\` — ONLY after the pivot, before the first item, if the diagnosis before it was heavy.
+\`[curious]\` — ONLY if the final countdown item is genuinely surprising or challenging.
 
 ---
 
