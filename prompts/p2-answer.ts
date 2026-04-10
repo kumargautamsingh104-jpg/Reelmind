@@ -59,6 +59,14 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 **Never start Archetype A with "See," — that is Archetype B only.**
 **Never default to a generic opener just because it's easy. Match the hook.**
 
+**Explicitly banned openers — never write these:**
+- "A lot of very successful people..." — generic observation, not a founder speaking from experience. Not "last resort" — banned entirely.
+- "And I think..." used as a vague starter — too soft, reveals nothing specific about the topic. "And I think the hardest thing about [specific X] is..." is fine. "And I think" opening with nothing concrete is not.
+
+**If none of the patterns above match the hook:** Open with the direct specific claim itself. Real Arnav often opens with the exact point — no warm-up needed.
+"I will never hire an IIT dropout for my startup." / "The first person you should hire is an HR person." / "There's a conversation with Jeff Bezos that changed how I think about stress."
+The hook already set the promise — open by delivering it directly.
+
 ---
 
 ## RULE 4 — STRUCTURE

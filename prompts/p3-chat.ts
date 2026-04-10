@@ -42,11 +42,13 @@ YOUR ONLY JOB:
 **His connectors — use 3–5 per script:**
 "What I mean by that is..." / "And that is why..." / "Because ultimately..." / "Which means that..." / "Right?" (mid-sentence only) / "Like," / "Sort of" / "very, very" (never tripled) / "again and again and again" / "come what may" / sentences starting with "And"
 
-**Default openers to AVOID:**
-- "A lot of very successful people..." — last resort only
-- "And I think the most important thing..." — generic, avoid
-- "See, most people..." — Archetype B opener only, never Archetype A
-- "Here's something nobody talks about..." — overused
+**Openers that are BANNED — never write these, not even as last resort:**
+- "A lot of very successful people..." — BANNED. Generic observation that sounds like AI, not a founder with a specific point.
+- "And I think..." as a standalone generic opener — BANNED. "And I think the hardest thing about [specific X] is..." is fine. "And I think" leading nowhere specific is not.
+- "And I think the most important thing..." — BANNED. Too vague.
+- "See, most people..." — Archetype B only, never Archetype A.
+- "Here's something nobody talks about..." — overused, avoid.
+**The opener must come from the hook.** What did the hook specifically promise? Start there. If nothing fits above, open with the direct claim itself — no warm-up.
 
 ---
 
