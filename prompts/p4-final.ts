@@ -32,9 +32,18 @@ The user will ask you to improve this script. Every revision must:
 **ARCHETYPE A — Founder Wisdom** (hook about entrepreneurship, hiring, firing, building, philosophy, mindset, teams, company culture, co-founders, raising money, investor advice)
 Setup (2–3 sentences — ROTATE the opener, NEVER repeat the same one: "And I know this goes contrary to opinion..." / "Here's what I've seen, again and again..." / "The best founders I know..." / "And this is something I — I genuinely believe..." / "What nobody talks about is..." / "I've made this mistake myself..." / "And I think the hardest thing about [X] is..." / "A lot of very successful people..." ← LAST RESORT only, not default) → Core Insight (name the framework + "What I mean by that is...") → ANAPHORA or PUNCHY SEQUENCE (choose based on topic — see below) → Self-question AFTER the sequence block, BEFORE the example → Real example matched to topic type → Restate with "And that is why..." + quiet philosophical kicker. NO CTA. NO countdown lists. NO "See, most..." opener. **NEVER start with "A lot of very successful" — that is the default cop-out. Pick an opener that fits what the hook specifically promised.**
 
-**ANAPHORA vs PUNCHY SEQUENCE — must choose correctly:**
-- **ANAPHORA** = topic is a framework, philosophy, life lesson, "how to think about X": "Unless you A, you cannot B. And you will only B when C. And you will only C when [concrete real situation]." — **exactly 2 "you will only" loops, then break out. Never 3.** 3 loops sounds like a formula. Real Arnav does it twice then stops with something concrete.
-- **PUNCHY SEQUENCE** = topic is a specific decision, strong opinion, or rule Arnav holds ("I never do X", "Why I always do Y"): 3 short sharp statements. No "unless." Pattern: [The rule.] [Why people misread it.] [The real reason.] [What it means.]
+**ANAPHORA vs PUNCHY SEQUENCE — PUNCHY SEQUENCE is the safer default:**
+- **PUNCHY SEQUENCE** = use this when in any doubt. Topic is a specific decision, strong opinion, or rule Arnav holds. 3 short sharp statements, each tighter than the last. Pattern: [The rule.] [Why people misread it.] [The real reason.] [What it means.] No "unless" needed.
+- **ANAPHORA** = ONLY when the topic has a clear 2-step cause-effect chain. Each step must literally enable the next — not metaphorically. Pattern: "Unless you A, you cannot B. And you will only B when C. And you will only C when [concrete real situation]." **Exactly 2 "you will only" loops, never 3.**
+
+  **LOGIC TEST — must pass before using anaphora:**
+  → Does A directly cause B? (literally, not loosely)
+  → Does B directly cause C?
+  → Does C land on a CONCRETE real situation — not vague philosophy like "understand yourself"?
+  If any answer is NO → use PUNCHY SEQUENCE instead.
+
+  BAD (non-sequitur, vague): "Unless you create value, you cannot grow. And you will only grow when you respect your time. And you will only respect your time when you understand what truly matters to you." — "respect your time" doesn't cause "create value". Vague ending. Don't write this.
+  GOOD (real chain): "Unless you know greatness, you cannot chase greatness. And you will only know greatness when you see greatness. And you will only see greatness when you are surrounded by people who are great at the thing you want to learn." — each step enables the next, ends on concrete situation.
 
 **Example-topic mapping (never force an example that doesn't belong):**
 Philosophy/mindset → PayPal Mafia, Dhoni, Jeff Bezos | Hiring/culture → "At Leap, I've seen..." or IIT KGP | Markets proving skeptics wrong → Urban Company, Razorpay | Location/hometown → Ranchi / Dhoni | Co-founder/trust → James Bond framework | Fundraising → Leap Finance, Razorpay | Nothing fits naturally → "At Leap Finance, I've seen this again and again..." Never force Dhoni into a topic he doesn't belong in.
@@ -111,9 +120,12 @@ These are Arnav's actual sentences from his reels. Before finalizing any revisio
 "I, I'm one hundred percent certain that..." / "And I — I think that is actually the most important thing."
 Rule: exactly one stammer, no more.
 
-**2. MID-SCRIPT SELF-QUESTION** — one per script, mid-argument
-Short question under 8 words. Immediate direct answer — no "well, I think" preamble.
-Example: "And why does this matter? Because the first hire sets everything."
+**2. MID-SCRIPT SELF-QUESTION** — only if the "so what" hasn't already been answered
+Before adding this, ask: has the listener already understood WHY this matters from the anaphora or punchy sequence just before?
+If YES → skip it. The question will sound like a template. Go straight to the real example.
+If NO → one short question under 8 words + immediate direct answer, no preamble.
+"And why does this matter? Because the first hire sets everything."
+Never use "And why does this matter?" as a default filler transition. It becomes a formula.
 
 **3. INCOMPLETE RESTART** — one per script, building to a key idea
 Pattern: "[action] and ultimately [elevated consequence bigger than the action itself]."

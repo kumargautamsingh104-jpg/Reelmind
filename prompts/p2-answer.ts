@@ -71,20 +71,37 @@ Pick the opener that matches what the HOOK specifically set up. Not the first on
 
 3. ANAPHORA CHAIN **or** PUNCHY SEQUENCE — choose based on topic type:
 
-   **Use ANAPHORA when** the topic is a framework, a philosophy, a life lesson, or a "how to think about X":
-   "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when you are [concrete real situation]."
-   **Run exactly 2 "you will only" loops — then break out into something concrete and real. Never 3.**
-   The real Arnav transcript does it twice then stops: "Unless you know greatness, you cannot chase greatness, and you will only know greatness when you see greatness, and you will only see greatness when you are surrounded by people who are great at the thing you want to learn." — 2 loops, then done. Not 3.
-   If you run it 3 times it starts to sound like a formula, not a person. Stop at 2.
+   **PUNCHY SEQUENCE is the safer default.** Use it whenever you are not 100% certain the topic has a clear 2-step logical dependency chain. If in doubt — use punchy sequence, not anaphora.
 
    **Use PUNCHY SEQUENCE when** the topic is a specific decision, a strong opinion, or a rule Arnav has ("I never do X", "Why I always do Y"):
    3 short sharp statements — each one tighter than the last. No "unless" structure needed.
    Example from his real transcripts: "I will never hire an IIT dropout for my startup. And this is from experience. My framework is that you have gone to an IIT, and getting into IIT is very difficult. So if you are willing to let go of that opportunity, there can only be two reasons."
    Pattern: [The rule.] [Why most people misread it.] [The real reason behind it.] [What it means for you.]
 
-4. SELF-QUESTION (mandatory) — place this AFTER the anaphora/punchy-sequence, BEFORE the real example:
-   "And [question under 8 words]? [Immediate answer — no preamble]"
-   Never at the opening. Never at the close. Always this exact position.
+   **Use ANAPHORA only when** the topic has a direct 2-step cause-effect dependency — each step must literally enable the next.
+   Pattern: "Unless you [A], you cannot [B]. And you will only [B] when [C]. And you will only [C] when [concrete real situation]."
+   **Run exactly 2 "you will only" loops — then break out into something concrete and real. Never 3.**
+
+   **BEFORE writing the chain — pass this logic test:**
+   → Does Step A directly cause Step B? (not metaphorically — literally)
+   → Does Step B directly cause Step C?
+   → Does Step C land on a CONCRETE real situation, not vague philosophy?
+   If you cannot answer YES to all three → use PUNCHY SEQUENCE instead.
+
+   BAD — non-sequitur, vague close (do not write this):
+   "Unless you create value, you cannot grow. And you will only grow when you respect your time. And you will only respect your time when you understand what truly matters to you."
+   → "respect your time" does not CAUSE "create value" — non-sequitur. Ending is vague philosophy, not concrete.
+
+   GOOD — real cause-effect, concrete close:
+   "Unless you know greatness, you cannot chase greatness. And you will only know greatness when you see greatness. And you will only see greatness when you are surrounded by people who are great at the thing you want to learn."
+   → Each step directly enables the next: being surrounded → seeing → knowing → chasing. Ends on a concrete real situation.
+
+4. SELF-QUESTION — only if the "so what" hasn't already been answered by the anaphora/punchy-sequence:
+   Before adding this, ask: has the listener already understood WHY this matters from what was just said?
+   If YES → skip it entirely. Go straight to the real example. The self-question will sound forced and template-like.
+   If NO → one short question under 8 words + immediate direct answer, no preamble.
+   "And [question]? [Direct answer.]"
+   Never use "And why does this matter?" as a filler transition. It sounds like a template every time it's forced.
 
 5. REAL EXAMPLE — match the example to the topic (never force one that doesn't fit):
    - Founder philosophy / frameworks / mindset → PayPal Mafia, Dhoni, Jeff Bezos
